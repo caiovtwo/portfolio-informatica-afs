@@ -1,0 +1,543 @@
+:root {
+  --blue: #1a55a0;
+  --blue-dark: #123d70;
+  --navy: #092c52;
+  --paper: #f5f7f9;
+  --white: #ffffff;
+  --text: #172738;
+  --muted: #697d8f;
+  --line: #dde5ec;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", "Trebuchet MS", Arial, sans-serif;
+  color: var(--text);
+  background: var(--paper);
+  line-height: 1.55;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.container {
+  width: min(1120px, calc(100% - 40px));
+  margin-inline: auto;
+}
+
+.header {
+  height: 72px;
+  display: flex;
+  align-items: center;
+  background: var(--navy);
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: var(--white);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.brand-logo {
+  width: 48px;
+  height: 48px;
+  display: block;
+  object-fit: contain;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  color: #d9e4ef;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.nav a:hover,
+.nav a:focus-visible {
+  color: var(--white);
+}
+
+.instagram-button {
+  padding: 9px 14px;
+  color: var(--white);
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  border-radius: 5px;
+}
+
+.instagram-button:hover,
+.instagram-button:focus-visible {
+  border-color: #f4a2c1;
+  background: #d62976;
+}
+
+.hero {
+  min-height: 460px;
+  display: flex;
+  align-items: center;
+  color: var(--white);
+  background:
+    linear-gradient(90deg, rgba(8, 42, 82, 0.94), rgba(20, 82, 151, 0.82)),
+    linear-gradient(135deg, #0d365f, #2d74b8);
+}
+
+.hero-inner {
+  max-width: 1120px;
+  padding: 70px 0;
+}
+
+.eyebrow,
+.kicker {
+  color: var(--blue);
+  font-size: 12px;
+  font-weight: 800;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.eyebrow {
+  color: #bfd4eb;
+}
+
+h1 {
+  margin: 4px 0 12px;
+  font-size: clamp(62px, 9vw, 96px);
+  line-height: 1;
+  letter-spacing: -5px;
+}
+
+.hero-description {
+  max-width: 620px;
+  color: #e5eef7;
+  font-size: clamp(18px, 2vw, 22px);
+}
+
+.primary-button {
+  display: inline-flex;
+  margin-top: 28px;
+  padding: 12px 18px;
+  border: 1px solid rgba(255, 255, 255, 0.58);
+  border-radius: 5px;
+  font-size: 14px;
+  font-weight: 800;
+  transition: background 180ms ease, color 180ms ease;
+}
+
+.primary-button:hover {
+  color: var(--navy);
+  background: var(--white);
+}
+
+.curriculum {
+  padding: 78px 0;
+}
+
+.section-heading {
+  margin-bottom: 30px;
+}
+
+.section-heading h2,
+.career-heading h2,
+.cta h2 {
+  margin-top: 5px;
+  color: var(--text);
+  font-size: clamp(34px, 5vw, 48px);
+  line-height: 1.08;
+  letter-spacing: -2px;
+}
+
+.year-list {
+  display: grid;
+  gap: 12px;
+}
+
+.year {
+  display: grid;
+  grid-template-columns: 210px 1fr;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.year-header {
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 22px;
+  color: var(--white);
+  background: var(--navy);
+}
+
+.year:nth-child(2) .year-header {
+  background: var(--blue);
+}
+
+.year:nth-child(3) .year-header {
+  background: #3d6678;
+}
+
+.year-header span {
+  font-size: 13px;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.year-header strong {
+  max-width: 150px;
+  font-size: 22px;
+  line-height: 1.12;
+}
+
+.topics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-content: center;
+  gap: 0 20px;
+  padding: 16px 24px;
+}
+
+.topics span {
+  min-height: 42px;
+  display: flex;
+  align-items: center;
+  border-bottom: 1px solid #edf1f4;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.topics span::before {
+  content: "";
+  flex: 0 0 7px;
+  width: 7px;
+  height: 7px;
+  margin-right: 10px;
+  border-radius: 50%;
+  background: #86aada;
+}
+
+.year:last-child .topics span:nth-last-child(-n + 1),
+.year:nth-child(2) .topics span:last-child,
+.year:first-child .topics span:last-child {
+  border-bottom: 0;
+}
+
+.career {
+  padding: 72px 0;
+  color: var(--white);
+  background: var(--blue-dark);
+}
+
+.career-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 30px;
+  margin-bottom: 28px;
+}
+
+.career-heading h2 {
+  color: var(--white);
+}
+
+.career-heading > p {
+  max-width: 280px;
+  color: #cadbec;
+  font-size: 14px;
+}
+
+.kicker.light {
+  color: #acd0f2;
+}
+
+.salary-table {
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.salary-row {
+  min-height: 96px;
+  display: grid;
+  grid-template-columns: 220px repeat(3, 1fr);
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.18);
+}
+
+.salary-row:last-child {
+  border-bottom: 0;
+}
+
+.salary-row > * {
+  min-height: 96px;
+  display: flex;
+  align-items: center;
+  padding: 16px 18px;
+  border-right: 1px solid rgba(255, 255, 255, 0.12);
+  color: #e8f0f8;
+  font-size: 14px;
+}
+
+.salary-row > *:last-child {
+  border-right: 0;
+}
+
+.salary-row strong {
+  color: #ffffff;
+  font-size: 17px;
+}
+
+.salary-row b {
+  color: #b9d5f2;
+  font-size: 16px;
+}
+
+.salary-header {
+  min-height: 52px;
+  background: rgba(4, 31, 61, 0.42);
+}
+
+.salary-header > * {
+  min-height: 52px;
+  color: #acd0f2;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.salary-note {
+  margin-top: 14px;
+  color: #a9bfd3;
+  font-size: 12px;
+}
+
+.cta {
+  padding: 58px 0;
+  background: var(--white);
+}
+
+.cta-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.cta h2 {
+  max-width: 620px;
+  font-size: clamp(30px, 4vw, 42px);
+}
+
+.instagram-link {
+  min-width: 350px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  color: var(--white);
+  background: var(--blue);
+  border-radius: 6px;
+  font-weight: 800;
+}
+
+.instagram-link > span {
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  border: 2px solid var(--white);
+  border-radius: 11px;
+  font-size: 22px;
+}
+
+.instagram-link small {
+  display: block;
+  font-size: 10px;
+  text-transform: uppercase;
+  opacity: 0.82;
+}
+
+footer {
+  padding: 18px 0;
+  color: #bfd0df;
+  background: var(--navy);
+  font-size: 12px;
+  text-align: center;
+}
+
+@media (max-width: 760px) {
+  .container {
+    width: min(100% - 28px, 1120px);
+  }
+
+  .header {
+    height: 70px;
+  }
+
+  .header-inner {
+    gap: 10px;
+  }
+
+  .brand {
+    min-width: 0;
+  }
+
+  .brand-logo {
+    width: 42px;
+    height: 42px;
+  }
+
+  .brand span:last-child {
+    max-width: 150px;
+    overflow-wrap: break-word;
+    line-height: 1.1;
+    font-size: 12px;
+  }
+
+  .nav {
+    gap: 0;
+  }
+
+  .nav a[href="#carreira"] {
+    display: none;
+  }
+
+  .instagram-button {
+    min-height: 42px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 9px 11px;
+  }
+
+  .hero {
+    min-height: 420px;
+  }
+
+  .hero-inner {
+    padding: 58px 0;
+  }
+
+  h1 {
+    font-size: clamp(52px, 18vw, 72px);
+    letter-spacing: -3px;
+  }
+
+  .hero-description {
+    font-size: 17px;
+  }
+
+  .primary-button {
+    min-height: 46px;
+  }
+
+  .curriculum,
+  .career {
+    padding: 58px 0;
+  }
+
+  .year {
+    grid-template-columns: 1fr;
+  }
+
+  .year-header {
+    min-height: 105px;
+  }
+
+  .topics {
+    grid-template-columns: 1fr;
+    padding: 10px 18px;
+  }
+
+  .topics span {
+    border-bottom: 1px solid #edf1f4 !important;
+  }
+
+  .topics span:last-child {
+    border-bottom: 0 !important;
+  }
+
+  .career-heading,
+  .cta-inner {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .salary-header {
+    display: none;
+  }
+
+  .salary-row {
+    grid-template-columns: 1fr;
+  }
+
+  .salary-row > * {
+    min-height: 0;
+    border-right: 0;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+  }
+
+  .salary-row > *:last-child {
+    border-bottom: 0;
+  }
+
+  .salary-row strong {
+    padding-top: 18px;
+  }
+
+  .salary-row b {
+    padding-block: 10px;
+  }
+
+  .salary-row:not(.salary-header) b::before,
+  .salary-row:not(.salary-header) > span:nth-of-type(1)::before,
+  .salary-row:not(.salary-header) > span:nth-of-type(2)::before {
+    display: block;
+    margin-right: 8px;
+    color: #9fc8ed;
+    font-size: 11px;
+    font-weight: 800;
+    text-transform: uppercase;
+  }
+
+  .salary-row:not(.salary-header) b::before {
+    content: "Júnior";
+  }
+
+  .salary-row:not(.salary-header) > span:nth-of-type(1)::before {
+    content: "Pleno";
+  }
+
+  .salary-row:not(.salary-header) > span:nth-of-type(2)::before {
+    content: "Sênior";
+  }
+
+  .instagram-link {
+    min-width: 0;
+    width: 100%;
+  }
+}
